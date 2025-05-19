@@ -1,0 +1,11 @@
+core.*
+*.pyc
+.vscode
+debug
+output
+codebase/draw/MMLU_data/
+codebase/draw/pics/
+codebase/draw/archived_data/
+codebase/draw/fonts/
+eval_benchmarks
+data
